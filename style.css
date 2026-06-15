@@ -237,13 +237,13 @@ p {
 #home .home-content .col a {
     margin-right: 15px;
 }
-
+ 
 #about,
 #help,
 #services,
 #blogs {
     padding: 6rem 0;
-}
+}       
 
 #about .row {
     display: grid;
@@ -253,6 +253,7 @@ p {
     margin-top: 3rem;
 }
 
+ 
 #about .row .col h3 {
     font-size: 25px;
 }
@@ -933,17 +934,12 @@ p {
     .nav-links.active {
         display: flex !important;
     }
-
-
-    #home .home-content .col h1 {
-        word-break: break-word;
-        overflow-wrap: break-word;
-    }
+ 
 
 
 }
 
-
+ 
 @media (max-width: 800px) {
     #home .home-content {
        
@@ -970,4 +966,9 @@ p {
     gap: 3px;
     flex-wrap: wrap; /* عشان لو الشاشة صغيرة ما يكسرش الدنيا */
 }
+
+ 
 }
+
+
+ 
